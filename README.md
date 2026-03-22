@@ -23,8 +23,6 @@ The goal is to provide a practical, field-tested reference that reflects how rea
 
 ## 2. Blockchain Explorers
 
-### What They Do
-
 Blockchain explorers are the foundational tools for any crypto investigation. They allow users to view transaction data, wallet balances, and historical activity directly from the blockchain.
 
 Common capabilities include:
@@ -33,7 +31,7 @@ Common capabilities include:
 - Tracking wallet balances and history  
 - Identifying timestamps and confirmations  
 
-### When to Use Them
+### When to Use Blockchain Explorers
 
 Explorers are typically the first step in any investigation. They are used to:
 
@@ -47,8 +45,6 @@ At this stage, the focus is on data collection rather than interpretation.
 
 ## 3. Advanced Analytics Platforms
 
-### Clustering and Risk Scoring Tools
-
 Advanced analytics platforms build on raw blockchain data by applying heuristics, machine learning, and proprietary datasets to identify patterns and relationships.
 
 Key functions include:
@@ -57,7 +53,7 @@ Key functions include:
 - Risk scoring based on exposure to illicit activity  
 - Identification of known entities such as exchanges, mixers, and services  
 
-### Used for Deeper Investigation
+### They Are Used for Deeper Investigation
 
 These platforms are used once initial tracing is complete. They help answer critical questions:
 
@@ -200,11 +196,9 @@ Professional analysis requires critical evaluation, cross-verification, and an u
 
 ---
 
-## 10. Contribution Section
+## 10. This toolkit is designed to evolve with the ecosystem.
 
-This toolkit is designed to evolve with the ecosystem.
-
-Contributions are encouraged from analysts, researchers, and practitioners who have experience with crypto tracing tools and methodologies.
+we highly encouraged Contributions  from analysts, researchers, and practitioners who have experience with crypto tracing tools and methodologies.
 
 You can contribute by:
 
